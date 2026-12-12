@@ -1,6 +1,22 @@
 # 掌中酒馆 APK 更新
 
-## 最新正式版 1.5.28
+## 最新正式版 1.6.0
+
+[下载 ARM64 APK](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.6.0/pocket-tavern-1.6.0-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.6.0) · [应用内更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
+
+在手机上打开「设置 → 应用更新 → 检查版本」，点「下载并更新」。校验通过后点「继续更新」，按 Android 提示确认安装。1.5.28 正式版可直接覆盖，保留已保存的角色、聊天和设置。请勿卸载旧版。若提示有草稿或临时聊天，请先保存，再打开普通角色会话进行更新。
+
+- 首页、聊天、资料库、连接和设置已重构。新增最近聊天搜索、角色封面与列表切换、角色排序和设置搜索。
+- 前端库改在打包时编译。修复首次打开误报删除、剧情记忆刷新冲突和角色默认预设被意外覆盖的问题。
+- 适用于 Android 8.0 及以上的 ARM64 设备。版本代码 36，安装包共 193,209,983 字节。已安装相同版本代码的设备无需重复更新。
+
+APK 的 SHA-256 为 `fbd54d0e767df7934ba178a0640b2d5eca8fbca1a513d24ec675a3807bcd005c`。
+
+已用默认更新地址验证 1.5.27 和 1.5.28 可发现新版，匿名下载的 APK 通过签名和完整性校验。Android 15 模拟器使用 x86_64 对照包验证覆盖升级，ARM64 实体手机尚未实测。
+
+---
+
+## 历史正式版 1.5.28
 
 手机底栏打开「设置 → 应用更新 → 检查版本」，点「下载并更新」后按 Android 提示确认安装。1.5.27 和 1.5.28 本地试用包可覆盖升级。安装包适用于 Android 8.0 及以上的 ARM64 设备。
 
