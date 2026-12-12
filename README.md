@@ -1,6 +1,20 @@
 # 掌中酒馆 APK 更新
 
-## 最新正式版 1.6.0
+## 最新正式版 1.6.1
+
+[下载 ARM64 APK](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.6.1/pocket-tavern-1.6.1-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.6.1) · [应用内更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
+
+手机底栏进入「设置 → 应用更新 → 检查版本」，点「下载并更新」。确认下载并校验后，点「继续更新」，按 Android 提示安装。请先保存临时聊天和草稿，保留旧应用。1.6.0（36）和 1.6.1 首版（37）都可直接覆盖升级。已安装 1.6.1（38）的设备无需重复更新。
+
+- 简洁模式启动时可以先选角色，准备好后自动进入聊天。再次点击可取消。
+- 长对话按篇幅分批显示，翻到顶部可继续查看历史。优化流式回复时的打字、滚动、剧情记忆和预览刷新。
+- 适用于 Android 8.0 及以上 ARM64 手机。版本代码 38，安装包共 193,246,847 字节。包名与 1.6.0 正式版相同，沿用原签名。
+
+APK 的 SHA-256 为 `dbaec5d4f5402699d1aae8b59dc7104985013d5639c6537e80aa61fdad30b104`。
+
+---
+
+## 历史正式版 1.6.0
 
 [下载 ARM64 APK](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.6.0/pocket-tavern-1.6.0-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.6.0) · [应用内更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
 
