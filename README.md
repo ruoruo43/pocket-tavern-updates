@@ -1,6 +1,45 @@
 # 掌中酒馆 APK 更新
 
-## 最新正式版 1.6.1
+## 最新正式版 1.7.0
+
+[下载 ARM64 安装包](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.0/pocket-tavern-1.7.0-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.7.0) · [校验文件](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.0/SHA256SUMS.txt) · [应用更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
+
+安装要求为 Android 8.0 及以上的 ARM64 手机。建议先更新系统 WebView。版本代码 39，包名 cn.jiang.pockettavern。沿用 1.6.1（38）签名，安装包共 193,939,071 字节。
+
+### 升级前先备份
+
+先保存草稿和临时聊天，在「设置 → 存储与备份」导出资料。保留旧应用，进入「设置 → 应用更新 → 检查版本」，选择「下载并更新」，点击「下载并校验」，通过后再按提示确认安装。也可下载完整 APK 直接覆盖安装。请勿先卸载或清除数据。
+
+旧世界书可以继续使用。编辑角色筛选条件后会采用新版格式，旧内核可能读不出修改后的规则。请保留升级前的备份。
+
+### 手机端新功能
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 快速选角色 | 首页「选择角色」按名称或文件名查找，点图钉收藏 |
+| 隐藏最近的消息 | 点「最近的聊天」旁的盾牌。标题和角色名仍会显示 |
+| 回看长对话 | 聊天顶部点放大镜查找原文、消息编号和备注，给剧情节点加书签 |
+| 掷骰判定 | 从输入框左侧菜单打开「掷骰子」，在本机掷出结果，按需追加到草稿 |
+| 找插件 | 首页右上角方格打开扩展市场，查看「精选」或「已安装」 |
+
+内核更新至 [SillyTavern 1.20.1](https://github.com/SillyTavern/SillyTavern/releases/tag/1.20.1)，预装酒馆助手 4.13.2、提示词模板 1.17.10.1 和跑团骰子 2.0.0。随手笔记、剧情时间线等精选项可按需安装。市场默认读取本地目录，确认联网安装前请核对作者、来源与目标提交。扩展和角色卡脚本可能读取聊天或发起网络请求。书签备注会随聊天导出。
+
+### 版本核对
+
+安装包的 SHA-256 为 `9a2592ac1f8281e9d941c75dccdf3a34300b361415fae4c9db6aeec87bacf70c`。
+
+- 36 组回归通过。已从公开链接下载并核对整个安装包。1.6.1 更新中心可识别新版。
+- Android 15 模拟器使用独立签名和配套的 x86_64 运行库，完成界面操作、覆盖升级和重启测试。
+- 在 ARM64 模拟器中，原签名 APK 从 1.6.1 覆盖安装到 1.7.0。Android 8.1 全系统模拟器上两个版本均未能完整启动。
+- 另用 ARM64 用户态模拟器运行正式包内的原始后端，已验证登录保护和插件资源读取，保存的中文聊天在重启后仍可读取。
+- 尚未在 ARM64 实体手机或真实模型服务上验证。
+
+APK 内保留相应的运行源码和许可。酒馆助手适用 PolyForm Noncommercial 1.0.0。
+
+<details>
+<summary>历史版本及当时的验证说明</summary>
+
+## 历史正式版 1.6.1
 
 [下载 ARM64 APK](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.6.1/pocket-tavern-1.6.1-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.6.1) · [应用内更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
 
@@ -196,3 +235,5 @@ APK：192054458字节。SHA256：e0e8a3e5cc79f9f8c24165d1a0d22dec9a67c31edd1ef09
 [1.5.20：中转与长聊天稳定性](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.5.20) · [1.5.19：设置搜索与行距](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.5.19) · [1.5.18：界面重组](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.5.18) · [1.5.17：运行环境与记忆缓存](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.5.17)
 
 应用不附带AI账号、API密钥、私人卡片、聊天或生图服务。SillyTavern及预装扩展保留各自许可证，APK运行资产包含对应源码和许可。
+
+</details>
