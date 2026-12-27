@@ -1,8 +1,54 @@
 # 掌中酒馆 APK 更新
 
-## 最新正式版 1.7.0
+## 最新正式版 1.7.1
 
-[下载 ARM64 安装包](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.0/pocket-tavern-1.7.0-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.7.0) · [校验文件](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.0/SHA256SUMS.txt) · [应用更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
+[下载 ARM64 安装包](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.1/pocket-tavern-1.7.1-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.7.1) · [校验文件](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.1/SHA256SUMS.txt) · [应用更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
+
+版本代码 **40**，包名 cn.jiang.pockettavern，安装包共 193,939,071 字节。最低安装要求为 Android 8.0、ARM64。建议使用较新的系统 WebView。沿用 1.6.1（38）和 1.7.0（39）的正式签名。
+
+### 本次隐私修订
+
+1.7.0 的预装助手启动时会向 GitLab 请求公开版本清单。**1.7.1 已取消这次请求**，打开助手信息和阅读本版说明也无需联网。助手版本号仍为 4.13.2，扩展市场里本版预装提交的开头为 `8c23a5e`。自行修改过或切换过来源的助手会保留原副本，请分别核对。
+
+应用自己的「自动检查新版」可以在「设置 → 应用更新」中调整。手动检查会访问所设更新源。使用在线模型时，相关对话和角色设定会发往你选择的服务。
+
+### 升级前先备份
+
+先保存草稿和临时聊天，在「设置 → 存储与备份」导出资料。保留旧应用，进入「设置 → 应用更新 → 检查版本」，选择「下载并更新」，点击「下载并校验」，通过后再按提示确认安装。也可下载完整 APK 直接覆盖安装。请勿先卸载或清除数据。
+
+旧世界书可以继续使用。编辑角色筛选条件后会采用新版格式，旧内核可能读不出修改后的规则。请保留升级前的备份。
+
+### 手机端新功能
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 快速选角色 | 首页「选择角色」按名称或文件名查找，点图钉收藏 |
+| 隐藏最近的消息 | 点「最近的聊天」旁的盾牌。标题和角色名仍会显示 |
+| 回看长对话 | 聊天顶部点放大镜查找原文、消息编号和备注，给剧情节点加书签 |
+| 掷骰判定 | 从输入框左侧菜单打开「掷骰子」，在本机掷出结果，按需追加到草稿 |
+| 查看助手变化 | 预装酒馆助手的「扩展信息 → 查看本版说明」可离线阅读，按需打开更新中心 |
+| 找插件 | 首页右上角方格打开扩展市场，查看「精选」或「已安装」 |
+
+内核更新至 [SillyTavern 1.20.1](https://github.com/SillyTavern/SillyTavern/releases/tag/1.20.1)，预装酒馆助手 4.13.2、提示词模板 1.17.10.1 和跑团骰子 2.0.0。随手笔记、剧情时间线等精选项可按需安装。市场默认读取本地目录，确认联网安装前请核对作者、来源与目标提交。扩展和角色卡脚本可能读取聊天或发起网络请求。书签备注会随聊天导出，不会加入提示词。
+
+### 版本核对
+
+安装包的 SHA-256 为 `0224d3eec63a45ea5a52a2a0460c9e8d7057804a0b47ef4138825c9a58d06320`。
+
+- 36 组回归检查通过。已从公开链接匿名下载并核对完整 APK。关闭通知权限的 1.7.0 测试客户端能手动发现 1.7.1 并下载。1.6.1 和 1.7.0 的更新逻辑均识别到版本 40，1.7.1 手动检查未重复提示。
+- Android 15 模拟器使用独立签名和 x86_64 运行库，验证 1.7.0 覆盖到 1.7.1，重启后仍可读取聊天、收藏、书签和世界书。
+- 原签名 ARM64 APK 已验证从 1.6.1 经 1.7.0 覆盖到 1.7.1。Android 8.1 全系统模拟器及 Android 15 的 x86 转译环境中，三个版本均未完整启动。
+- 正式 APK 内的 ARM64 后端另在独立用户态模拟中运行，读取了 1.7.0 保存的中文聊天。配套浏览器测试完成首页、角色、插件和本地说明操作，测试期间网页未请求外部 HTTP 服务。此项未接入 Android 原生更新组件。
+- 未在 ARM64 实体手机、真实模型或生图服务上验证。本次恶意软件扫描无检出，生产依赖审计未命中已知漏洞。后续下载的脚本和未知风险仍需单独评估。
+
+APK 内保留相应的运行源码和许可。酒馆助手适用 PolyForm Noncommercial 1.0.0。
+
+<details>
+<summary>历史版本及当时的验证说明</summary>
+
+## 历史正式版 1.7.0
+
+[下载 ARM64 安装包](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.0/pocket-tavern-1.7.0-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.7.0) · [校验文件](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.0/SHA256SUMS.txt) · [应用更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.0/update.json)
 
 安装要求为 Android 8.0 及以上的 ARM64 手机。建议先更新系统 WebView。版本代码 39，包名 cn.jiang.pockettavern。沿用 1.6.1（38）签名，安装包共 193,939,071 字节。
 
@@ -36,8 +82,7 @@
 
 APK 内保留相应的运行源码和许可。酒馆助手适用 PolyForm Noncommercial 1.0.0。
 
-<details>
-<summary>历史版本及当时的验证说明</summary>
+---
 
 ## 历史正式版 1.6.1
 
