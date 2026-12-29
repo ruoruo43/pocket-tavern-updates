@@ -1,8 +1,42 @@
 # 掌中酒馆 APK 更新
 
-## 最新正式版 1.7.2
+## 最新正式版 1.8.0
 
-[下载 ARM64 安装包](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.2/pocket-tavern-1.7.2-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.7.2) · [校验文件](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.2/SHA256SUMS.txt) · [应用更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
+[下载 ARM64 安装包](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.8.0/pocket-tavern-1.8.0-arm64.apk) · [SHA-256 校验](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.8.0/SHA256SUMS.txt) · [手机更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/latest/download/update.json)
+
+适用于 Android 8.0 及以上的 ARM64 手机。版本代码 42，包名 `cn.jiang.pockettavern`。签名与 1.7.2（41）一致，可保留原应用覆盖升级。
+
+### 怎样更新
+
+1. 保存草稿、临时聊天和正在编辑的内容。先到「设置 → 存储与备份」导出资料，确认备份可用。
+2. 进入「设置 → 应用更新」，点「检查版本」。看到 1.8.0 后选择「下载并更新 → 下载并校验」。
+3. 校验通过后点「继续更新」，按 Android 系统提示确认安装。如果系统要求允许从此来源安装应用，请核对来源后再确认。
+4. 升级后首次打开需要解压和核对资源，请等待完成，再打开原有聊天检查记录和书签。
+
+保留原应用，不要卸载或清空数据。使用自定义更新源的用户可检查是否已切回默认源。如果 GitHub 下载不稳定，可从本页下载完整 APK 覆盖安装。出现签名冲突时请停止安装，参考[历史签名迁移说明](https://github.com/ruoruo43/pocket-tavern-updates/blob/main/MIGRATION-1.5.8.md)。
+
+### 有哪些变化
+
+- **首页与设置**　重新排版角色封面、最近聊天、资料库、连接和备份页。新用户默认星夜主题，已有配色选择会保留。可选星夜、月白、青瓷。
+- **聊天与阅读**　点顶部放大镜可切换较早或较新的搜索结果。远距离定位会分批加载，支持停止和回到原处。隐藏最近聊天的预览后，搜索不会命中被隐藏的正文。
+- **资料库**　可按文件大小排序，聊天记录可筛选单聊和群聊。小型角色库优先加载符合条件的本地原图。
+- **流式回复**　修复相邻内容到达太快时，第二段可能要等下一段到达才显示的问题。改进中转服务不同换行方式和模型列表分片的兼容性。
+- **备份**　旧聊天的换行处理与读取逻辑统一。当所有候选资料都无法读取时停止备份，避免空快照淘汰旧副本。如果有跳过的文件，请检查备份结果。
+
+### 版本核对
+
+完整 APK 共 194,381,520 字节，SHA-256 为 `4b861d21d70301cd2d8cb5649f6c932f2493c71b86c08f57abef026f392951ed`。
+
+内核为 SillyTavern 1.20.1，保留原有预装扩展和数据格式。旧版调整过的图片、世界书和模型设置会沿用。使用 AI 时，相关对话和角色设定会发送到你选择的服务。请只启用可信来源的卡片脚本和扩展。
+
+已核对 ARM64 包签名及运行资源，在 Android 15 x86_64 模拟器使用同签名对照包验证覆盖升级和旧聊天保留。未在 ARM64 实体手机或真实付费模型上验收。APK 运行资源保留对应程序代码及各组件许可。
+
+<details>
+<summary>历史版本及当时的验证说明</summary>
+
+## 历史正式版 1.7.2
+
+[下载 ARM64 安装包](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.2/pocket-tavern-1.7.2-arm64.apk) · [发行说明](https://github.com/ruoruo43/pocket-tavern-updates/releases/tag/v1.7.2) · [校验文件](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.2/SHA256SUMS.txt) · [应用更新清单](https://github.com/ruoruo43/pocket-tavern-updates/releases/download/v1.7.2/update.json)
 
 版本代码 **41**，包名 `cn.jiang.pockettavern`，安装包共 194,008,784 字节。请使用原生 ARM64 手机。安装要求为 Android 8.0 及以上，建议更新系统 WebView。沿用 1.6.1（38）、1.7.0（39）和 1.7.1（40）的正式签名。
 
@@ -50,9 +84,6 @@
 - 尚未在 ARM64 实体手机、真实模型或生图服务上验证。本版扫描未检出威胁，生产依赖审计未命中已知公告。第三方脚本、导入内容及未来更新需要单独评估。
 
 APK 内保留相应的运行源码和许可。酒馆助手适用 PolyForm Noncommercial 1.0.0。
-
-<details>
-<summary>历史版本及当时的验证说明</summary>
 
 ## 历史正式版 1.7.1
 
